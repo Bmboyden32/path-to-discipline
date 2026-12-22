@@ -1,27 +1,21 @@
-FAITHFUL HABITS 4.2 — Update notes
+FAITHFUL HABITS — VERSION 4.3 (Android-first web app)
 
-INSTALL / UPDATE
-1. Export a backup from your existing app Settings.
-2. Extract this ZIP. Upload index.html, sw.js and README.txt to the ROOT of your existing path-to-discipline GitHub repository, directly to main. Do not change the repository address, manifest or icons.
-3. Open the existing published app after Pages deployment succeeds. Close and reopen or refresh in Chrome if old content remains. Do not clear site data.
+UPDATE
+1. Export a backup in the installed app's Settings.
+2. Extract Faithful-Habits-v4.3-Update.zip.
+3. Upload index.html, sw.js and README.txt to the root of your existing GitHub repository, commit to main. Keep manifest.json and both icon files unchanged.
+4. Once GitHub Pages has deployed, close/reopen the installed app while online. No reinstall or storage deletion is necessary.
+5. Verify the version in Settings. Restore the backup only if needed.
 
-WHAT'S NEW
-- Faith Focused: clean cross without rays, live local clock, daily scripture, integrated intentions.
-- Dark RPG: date and six scenes (campfire, dungeon, mountain pass, enchanted forest, castle at dusk, moonlit river), daily scripture, integrated quest board. Adaptive also has the unified list and verse.
-- Each scheduled exercise is shown in Today; workout completion gets 20 XP once, and Bible reading also gets 20 XP once. Practice and Today share completion state. Old manually linked quest IDs are reused where possible. Rest days with no exercises have no workout quest. Logged runs appear in today's workout or fill actuals on a planned running task.
-- Searchable reading plan and Bible book choices, chapter selector and optional verse range. Plans advance one selection per calendar day; you can override the passage. Seven default daily passages have locally embedded public-domain WEB verses. Other references use bible-api.com (only the reference is sent) with local cache and offline unavailable message; full translations continue to open in Bible Gateway.
-- Training goals include strength, muscle gain, fat loss, maintenance, endurance, 5K (3.1 mi), 10K (6.2 mi), half marathon, marathon, hybrid, mobility and calisthenics. Optional profile values in inches and pounds; existing metric values convert once. Easy, Standard and Hard preferences, safety screening, equipment, duration and baseline-based weekly running sessions. Reassess the baseline after each week; this is not an end-to-end race plan or medical/pediatric program. Gains are goals, not predictions. Hard preference is capped for inexperienced users.
-- Foreground GPS route trace, duration, miles and min/mile; permission required. Pauses when the app is hidden or you leave training. GPS may be inaccurate; manual entry available. Only distance, time and date are persisted, not coordinates. No screen-off/background tracking, Wear OS companion, watch sync or automatic reminder delivery. Use Android Clock or Calendar for reminders as before.
-- Hidden achievements and milestones appear upon unlocking; previous logs and journal are preserved. Backup / restore uses the same storage key.
+FEATURES
+Faith is first in Practice. Search/select books and plans in combined autocomplete fields. Reset the timer independently of completion/notes. Selected plans advance on a later day after completion, without skipping missed days; reading history is retained. The WEB daily verse and preferred translation links remain.
+Body has separate location and indoor/outdoor options, detailed equipment choices and saved location profiles. Re-select specific machines instead of old generic machine/cardio categories. Lifting and running experience are separate. The weekly generator respects 1–6 training days and keeps scheduled long runs on Saturday; rest days are labeled. Warm-up, main exercise and cool-down instructions are specified. Exercise guide links are targeted searches for reputable demonstrations except where a direct link is supplied. Set/reps/lb logs, previous performance, substitution and a rest timer are available. The optional weather panel retrieves approximate-location forecasts from Open-Meteo, displays Fahrenheit/mph and Saturday outlook, and adds advisory text to outdoor plans. It does not silently reschedule training.
+Running: dedicated screen mode, GPS accuracy in feet, estimated current/average pace and mile splits, manual logs, basic personal records, cancel/discard, interval speech cues and optional Screen Wake Lock. Foreground GPS only; Android can suspend web apps when hidden or locked. Native Android background tracking and Wear OS/Pixel Watch syncing are not included. Use manual entries from your watch if needed. Speech and wake lock depend on device support. Route coordinates are not saved or uploaded by the run tracker.
+Journey: monthly calendar, faith and fitness summaries, one achievement collection; locked rewards remain hidden. Faith Focused and Dark RPG each have optional time-of-day scenery; RPG adds a clock. Existing palettes and borders remain. Same storage key and data format as v4.2; new fields are additive.
 
-TRAINING SOURCES
-ACSM 2026 position stand: https://pubmed.ncbi.nlm.nih.gov/41843416/
-CDC adult activity guidance: https://www.cdc.gov/physical-activity-basics/guidelines/adults.html
-NHS Couch to 5K: https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/
-AMA healthy running: https://www.ama-assn.org/public-health/prevention-wellness/what-doctors-want-patients-know-about-healthy-running
-BAA marathon training (external reference, not copied): https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/
-ISSN protein and exercise: https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/
-Public-domain World English Bible: https://worldenglish.bible/ ; API https://bible-api.com/
+GUIDANCE / LIMITATIONS
+General adult exercise guidance only, not a medical or race-specific prescription. Choose a conservative baseline and seek individualized advice for restrictions, symptoms, or specific performance targets. Do not train through sharp pain, dizziness or chest discomfort. Suggested workouts are weekly templates, not a full multi-month training program. Time and split estimates are approximate. A small increase after comfortable sessions is a suggestion, never an automatic weight prescription. Weather is optional, internet-dependent and not a safety guarantee. Forecast requests send rounded coordinates to Open-Meteo (https://open-meteo.com/); forecasts are cached without coordinates. Scripture API availability and preferred translation links require connectivity. Existing calendar/clock reminder approach unchanged.
+Sources: https://acsm.org/resistance-training-guidelines-update-2026/ ; https://www.cdc.gov/physical-activity-basics/guidelines/adults.html ; https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/ ; https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/ ; https://open-meteo.com/en/docs ; https://developer.android.com/develop/sensors-and-location/location/permissions
 
-TESTING / LIMITATIONS
-Chromium interface tests with simulated localStorage and mocked Bible API, migration from a test 4.1 state, imperial conversion, synchronized exercise and Bible completion, scene switching, manual run logging and achievement display. Actual Android GPS, external Bible API availability, offline service worker and installation updates must be tested on device. No new subscription required. Keep backup before updating.
+TESTING
+JavaScript syntax and Chromium simulated storage UI tests passed for Faith-first navigation, scripture selection and timer reset, weekly schedule counts and Saturday long runs across all goal/frequency combinations, saving a weekly plan, running mode, discard, manual log, achievements and dynamic themes. Actual Android installation, outdoor GPS accuracy, live API availability, audio and wake lock require device tests. Do not clear storage; export backups periodically.
