@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Path to Discipline",
-  "short_name": "Discipline",
+  "name": "Faithful Habits",
+  "short_name": "Faithful Habits",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -18,8 +18,8 @@
       "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ],
-  "description": "Build discipline, one day at a time."
+  "description": "Grow in faith and build lasting habits."
 }
