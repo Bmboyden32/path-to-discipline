@@ -1,3 +1,12 @@
+FAITHFUL HABITS 4.5 — THEMED CONTROLS & CLEANER NAVIGATION
+
+Update: back up your app, then replace index.html, sw.js and README.txt in the existing repository. Keep the icon, manifest and web address.
+
+NEW: All application select controls now open a themed in-app dialog. Large selectors include search; the training goal selector groups 16 goals. Android date/time, file, color and permission dialogs remain system controls. The training planner is divided into five steps; the original controls and saved data remain compatible. Height is entered as feet and inches. Added a 365-day chapter-based Bible schedule alongside seven existing plans. Faith tasks appear before Body. Today opens a dedicated task editor, and the top-right menu opens profile settings. Journey month navigation crosses years and supports month/year jumping. Milestone and reward sections are deduplicated across theme labels. Dynamic scenery now fills the portrait viewport behind translucent panels; static mode disables it.
+
+TESTING: Mobile-sized Chromium tests with simulated local storage covered selectors, reading plan selection, profile and task editor, December-to-January navigation, single Journey collections in all three themes, portrait preview, feet/inches conversion, 4-day home hybrid generation, and v4.4 saved profile, journal, reading completion and preset preservation. Real Android testing is still required. New powerlifting and athletic goal options provide general strength and hybrid foundations, not competition-specific training. GPS remains foreground-only; native screen-off GPS and watch integration are not included.
+
+--- PREVIOUS DOCUMENTATION (features retained unless superseded above) ---
 FAITHFUL HABITS — VERSION 4.4 (Android-first web app)
 
 UPDATE
