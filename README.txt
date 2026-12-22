@@ -1,27 +1,27 @@
-FAITHFUL HABITS — Version 4.1 / Rebrand
+FAITHFUL HABITS 4.2 — Update notes
 
-UPDATE (existing installation)
-1. In the current app, Settings > Export backup. Keep the JSON private.
-2. Extract this update ZIP and upload all six files: index.html, sw.js, README.txt, manifest.json, icon-192.png and icon-512.png to the ROOT of your existing GitHub repository, replacing the previous versions. Do not upload this ZIP or your backup.
-3. Commit directly to main. GitHub Pages republishes automatically.
-4. Open the existing site while online. Close and reopen the installed app after publication. Check Settings > Data & privacy for VERSION 4.1. Do not clear browser storage or uninstall. The manifest and icons are updated. Keep the original repository URL and app identity to preserve progress. Android may retain the old launcher name/icon until Chrome refreshes the installed app metadata. Do not uninstall or clear data; back up first.
+INSTALL / UPDATE
+1. Export a backup from your existing app Settings.
+2. Extract this ZIP. Upload index.html, sw.js and README.txt to the ROOT of your existing path-to-discipline GitHub repository, directly to main. Do not change the repository address, manifest or icons.
+3. Open the existing published app after Pages deployment succeeds. Close and reopen or refresh in Chrome if old content remains. Do not clear site data.
 
 WHAT'S NEW
-- Faithful Habits branding, refreshed icon, updated app title, introduction, backup and reminder names. Previously imported calendar events keep their old names unless edited or replaced; avoid duplicate reminders.
-- Faith Focused: five palettes, custom accent and border, Christian cross art/watermark, light rays and devotional introduction.
-- Dark RPG: four palettes, customizable wood frames, animated campfire or torchlit dungeon scene, RPG introduction.
-- Adaptive: automatically follows system light/dark color scheme. Custom accent and frame retained per theme. Former Minimal, Midnight and Discipline migrate to Adaptive; Zen migrates to Faith Focused.
-- Settings lets you preview or disable the introduction and disable celebration effects. Reduced-motion preferences are respected. Artwork is inline and works offline.
-- Navigation: Today / Practice / Journal / Journey / Settings. Focus timer removed; previously earned focus XP and history are retained.
-- Practice > Body > Build your training plan: goal, location, equipment, experience, duration, days/week, body profile, movement preference and readiness. Preview a session or save a future weekly plan. No automatic replacement of completed exercises without confirmation. The weekly plan assumes the same equipment; rebuild today's session as access changes. Manual editing is still available.
-- Practice > Faith: NKJV, NIV, ESV, KJV, NLT, NASB, CSB, WEB. Open selected passage in Bible Gateway (internet required). No full translation text bundled. Reading timer, passage history, prayer and reflection remain local and work offline.
+- Faith Focused: clean cross without rays, live local clock, daily scripture, integrated intentions.
+- Dark RPG: date and six scenes (campfire, dungeon, mountain pass, enchanted forest, castle at dusk, moonlit river), daily scripture, integrated quest board. Adaptive also has the unified list and verse.
+- Each scheduled exercise is shown in Today; workout completion gets 20 XP once, and Bible reading also gets 20 XP once. Practice and Today share completion state. Old manually linked quest IDs are reused where possible. Rest days with no exercises have no workout quest. Logged runs appear in today's workout or fill actuals on a planned running task.
+- Searchable reading plan and Bible book choices, chapter selector and optional verse range. Plans advance one selection per calendar day; you can override the passage. Seven default daily passages have locally embedded public-domain WEB verses. Other references use bible-api.com (only the reference is sent) with local cache and offline unavailable message; full translations continue to open in Bible Gateway.
+- Training goals include strength, muscle gain, fat loss, maintenance, endurance, 5K (3.1 mi), 10K (6.2 mi), half marathon, marathon, hybrid, mobility and calisthenics. Optional profile values in inches and pounds; existing metric values convert once. Easy, Standard and Hard preferences, safety screening, equipment, duration and baseline-based weekly running sessions. Reassess the baseline after each week; this is not an end-to-end race plan or medical/pediatric program. Gains are goals, not predictions. Hard preference is capped for inexperienced users.
+- Foreground GPS route trace, duration, miles and min/mile; permission required. Pauses when the app is hidden or you leave training. GPS may be inaccurate; manual entry available. Only distance, time and date are persisted, not coordinates. No screen-off/background tracking, Wear OS companion, watch sync or automatic reminder delivery. Use Android Clock or Calendar for reminders as before.
+- Hidden achievements and milestones appear upon unlocking; previous logs and journal are preserved. Backup / restore uses the same storage key.
 
-TRAINING GUIDANCE
-The generator is a conservative, rule-based starter planner for generally healthy adults, not individualized medical or sports coaching. Age, gender, height and weight are optional; height and weight provide equipment-fit and scaling context. Training loads are not derived from these measurements. No calorie targets or weight-loss prescriptions. Pain, injury, pregnancy/postpartum, other health restrictions or age under 18 require individual guidance instead of the generated plan. Recovery sessions are optional. Begin gently; progress as tolerated.
-Sources: ACSM 2026 resistance training guidelines https://acsm.org/resistance-training-guidelines-update-2026/ ; CDC adult activity https://www.cdc.gov/physical-activity-basics/guidelines/adults.html/ ; CDC activity and weight https://www.cdc.gov/healthy-weight-growth/physical-activity/index.html
+TRAINING SOURCES
+ACSM 2026 position stand: https://pubmed.ncbi.nlm.nih.gov/41843416/
+CDC adult activity guidance: https://www.cdc.gov/physical-activity-basics/guidelines/adults.html
+NHS Couch to 5K: https://www.nhs.uk/better-health/get-active/get-running-with-couch-to-5k/couch-to-5k-running-plan/
+AMA healthy running: https://www.ama-assn.org/public-health/prevention-wellness/what-doctors-want-patients-know-about-healthy-running
+BAA marathon training (external reference, not copied): https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/
+ISSN protein and exercise: https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/
+Public-domain World English Bible: https://worldenglish.bible/ ; API https://bible-api.com/
 
-REMINDERS AND PRIVACY
-Existing Android Clock / Calendar reminders still work independently. Settings exports recurring calendar reminders and offers a notification test. No scheduled web push server. Data is stored locally in the same browser profile; no account or server uploads. Bible links send the selected passage and translation to Bible Gateway, not your notes or body profile. Backup files may contain personal data, so do not upload them to GitHub.
-
-TEST STATUS
-Version 4.0 JavaScript syntax checks and Chromium DOM tests with simulated localStorage passed, including V3 migration, saved XP, workout, prayer and journal records, theme changes, system light/dark changes, workout preview/apply, under-18 guard, translation selection and passage URL. Version 4.1 branding changes were syntax-checked; actual launcher metadata refresh has not been tested. Direct local navigation was blocked by the test environment. GitHub deployment, actual Android install/update, service worker/offline behavior, notifications and external scripture delivery need device verification.
+TESTING / LIMITATIONS
+Chromium interface tests with simulated localStorage and mocked Bible API, migration from a test 4.1 state, imperial conversion, synchronized exercise and Bible completion, scene switching, manual run logging and achievement display. Actual Android GPS, external Bible API availability, offline service worker and installation updates must be tested on device. No new subscription required. Keep backup before updating.
